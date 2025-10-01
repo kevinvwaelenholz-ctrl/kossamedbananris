@@ -1,0 +1,1786 @@
+
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Järna Kök & Bar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+
+        ::-webkit-scrollbar {
+        width: 20px;
+        
+        
+    }
+    ::-webkit-scrollbar-track {
+      background: #333;
+      
+    
+    }
+    ::-webkit-scrollbar-thumb {
+      background: linear-gradient(180deg, #ffc400, #ff7b00);
+      border-radius: 5px;
+      height: 68px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: linear-gradient(180deg, #ff7b00, #ffc400);
+    }
+
+    .html {
+        scroll-behavior: smooth;
+    }
+
+        /* Grundstil */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            color: #333;
+            line-height: 1.6;
+            background-color: #f8f5f0;
+        }
+        
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        
+        /* Header */
+        header {
+            background-color: #1a1a1a;
+            color: #fff;
+            padding: 15px 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            
+        }
+        
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            font-weight: 700;
+            color: #d4af37;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin-left: 30px;
+        }
+        
+        nav ul li a {
+            text-decoration: none;
+            color: #fff;
+            font-weight: 500;
+            font-size: 16px;
+            transition: color 0.3s;
+            letter-spacing: 0.5px;
+        }
+        
+        nav ul li a:hover {
+            color: #d4af37;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                        url("bilder/Bar1.jpeg");
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            margin-top: 60px;
+            
+        }
+
+        
+        
+        .hero-content h1 {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+            letter-spacing: 2px;
+        }
+        
+        .hero-content .subtitle {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+            color: #d4af37;
+            font-weight: 500;
+            letter-spacing: 3px;
+            
+        }
+        
+        .hero-content p {
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+            max-width: 700px;
+            line-height: 1.8;
+        }
+        
+        .btn {
+            display: inline-block;
+            
+            color: #d4af37;
+            padding: 14px 35px;
+            text-decoration: none;
+            border-radius: 55px;
+            font-weight: 600;
+            transition: all 0,3s;
+            margin: 0 15px;
+            font-size: 16px;
+            letter-spacing: 1px;
+            border: 2px solid #d4af37;
+            
+        }
+        
+        .btn:hover {
+            
+            color: #ffffff;
+            background: linear-gradient(to right, #ffc400, #ff7b00);
+            
+                        
+        }
+        
+        .btn-outline {
+            display: inline-block;
+            
+            color: #d4af37;
+            padding: 14px 35px;
+            text-decoration: none;
+            border-radius: 55px;
+            font-weight: 600;
+            transition: all 0.3s;
+            margin: 0 15px;
+            font-size: 16px;
+            letter-spacing: 1px;
+            border: 2px solid #d4af37;
+        }
+        
+        .btn-outline:hover {
+            color: #ffffff;
+            background: linear-gradient(to right, #ffc400, #ff7b00); 
+        }
+        
+        /* About Section */
+        .about {
+            padding: 100px 0;
+            background-color: #202020;
+        }
+        
+        .about-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+        
+        .about-text {
+            flex: 1;
+            min-width: 300px;
+            padding-right: 60px;
+        }
+        
+        .about-text h2 {
+            font-size: 2.8rem;
+            margin-bottom: 25px;
+            color: #fff;
+        }
+
+        .about-text .highlight {
+            color: #d4af37;
+            margin-top: -40px;
+            letter-spacing: 3px;
+
+        }
+        
+        .about-text p {
+            font-size: 1.1rem;
+            margin-bottom: 40px;
+            line-height: 1.8;
+            color: #ffffff;
+        }
+        
+        .stats {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 40px;
+            text-shadow:1px 1px 20px #d8c072;
+
+        }
+        
+        .stat-item {
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 3rem;
+            font-weight: bold;
+            color: #d4af37; 
+            display: block;
+            line-height: 1;
+        }
+        
+        .stat-label {
+            font-size: 1rem;
+            color: #aea7a7;
+            margin-top: 10px;
+            font-weight: 500;
+        }
+        
+        .about-image {
+            flex: 1;
+            min-width: 300px;
+            position: relative;
+        }
+        
+        .about-image img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+    
+        
+        /* Menu Section */
+        .menu {
+            padding: 100px 0;
+            background-color: #1a1a1a;
+            color: #fff;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 2.8rem;
+            color: #fff;
+        }
+        
+        .section-subtitle {
+            text-align: center;
+            margin-bottom: 60px;
+            font-size: 1.2rem;
+            color: #ccc;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .menu-category {
+            margin-bottom: 50px;
+        }
+        
+
+        .menu-category h3 {
+            font-size: 1.8rem;
+            margin-bottom: 25px;
+            color: #d4af37;
+            border-bottom: 2px solid #d4af37;
+            padding-bottom: 10px;
+        }
+        
+        .menu-subcategory {
+            margin-bottom: 30px;
+        }
+        
+        .menu-subcategory h4 {
+            font-size: 1.4rem;
+            margin-bottom: 20px;
+            color: #fff;
+            padding-left: 15px;
+            border-left: 3px solid #d4af37;
+        }
+        
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .menu-item {
+            background: #232222;
+            padding: 20px;
+            transition: transform 0.3s;
+            border-radius: 7px;
+            
+        }
+        
+        .menu-item:hover {
+            transform: translateY(-3px);
+        
+            
+        }
+         .menu-item:hover .item-name {
+            color: #d4af37;
+
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        
+        .item-name {
+            font-weight: 600;
+            font-size: 1.1rem;
+            color: #fff;
+        }
+
+        .item-name:hover {
+            color: #d4af37;
+        }
+
+        .item-price {
+            color: #d4af37;
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+        
+        .item-desc {
+            color: #ccc;
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+        .välj {
+            color: #d4af37;
+            font-weight: 600;
+            margin-bottom: 5px;
+            margin-top: 5px;
+            font: italic 1.1rem/1.6 "Helvetica Neue", sans-serif;
+        }
+        
+        /* Environment Section */
+        .environment {
+            padding: 100px 0;
+            background-color: #202020;
+        }
+        
+        .environment-content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 50px;
+            margin-top: 50px;
+        }
+        
+        .env-card {
+            flex: 1;
+            min-width: 300px;
+            padding: 40px;
+            position: relative;
+        }
+
+        .env-card h3 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            color: #d4af37;
+        }
+        
+        .env-card p {
+            margin-bottom: 25px;
+            line-height: 1.8;
+            color: #ccc;
+        }
+        
+        .env-features {
+            list-style: none;
+            margin-top: 25px;
+            color: #ccc;
+        }
+        
+        .env-features li {
+            margin-bottom: 12px;
+            padding-left: 25px;
+            position: relative;
+        }
+        
+        .env-features li:before {
+            content: "•";
+            color: #d4af37;
+            position: absolute;
+            left: 0;
+            font-size: 1.5rem;
+        }
+        
+        .env-image {
+            flex: 1;
+            min-width: 300px;
+            height: 400px;
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .env-image.indoor {
+            background-image: url("bilder/Bar2.jpeg");
+              
+        }
+
+        
+        
+        .env-image.outdoor {
+            background-image: url("bilder/Uteservering.jpeg");
+        }
+        
+        /* Contact Section - HELT OMDESIGNAD */
+        .contact {
+            padding: 100px 0;
+            background-color: #1a1a1a;
+            color: #fff;
+            text-align: center;
+        }
+        
+        .contact-header {
+            margin-bottom: 60px;
+        }
+        
+        .contact-header h1 {
+            font-size: 3.5rem;
+            color: #fff;
+            margin-bottom: 0;
+            font-weight: 700;
+        }
+        
+        .contact-header h2 {
+            font-size: 3.5rem;
+            color: #d4af37;
+            margin-top: -10px;
+            margin-bottom: 30px;
+            font-weight: 700;
+        }
+        
+        .contact-header p {
+            font-size: 1.2rem;
+            color: #ccc;
+            max-width: 600px;
+            margin: 0 auto;
+            line-height: 1.8;
+        }
+        
+        .contact-icons {
+            display: flex;
+            justify-content: center;
+            gap: 80px;
+            margin-top: 60px;
+            flex-wrap: wrap;
+        }
+        
+        .contact-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .icon-circle {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(to right, #ffc400, #ff7b00);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            margin-left: 30px;
+        }
+        
+        .icon-circle i {
+            font-size: 30px;
+            color: #1a1a1a;
+            
+        }
+        
+        .contact-label {
+            color: #d4af37;
+            font-weight: 600;
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-left: 33px;
+            
+        }
+        
+        .contact-value {
+            color: #fff;
+            font-size: 1rem;
+            margin-left: 30px;
+            
+        }
+        
+        /* Footer - Uppdaterad enligt bild */
+        footer {
+            background-color: #202020;
+            color: #fff;
+            padding: 80px 0 30px;
+        }
+        
+        .footer-content {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            margin-bottom: 50px;
+            gap: 40px;
+        }
+        
+        .footer-col {
+            flex: 1;
+            min-width: 250px;
+        }
+        
+        .footer-col:first-child {
+            flex: 2;
+            min-width: 300px;
+        }
+        
+        .footer-col h3 {
+            font-size: 1.3rem;
+            margin-bottom: 25px;
+            color: #d4af37;
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .footer-col p {
+            margin-bottom: 20px;
+            line-height: 1.8;
+            color: #ccc;
+            max-width: 400px;
+        }
+        
+        .footer-col ul {
+            list-style: none;
+        }
+        
+        .footer-col ul li {
+            margin-bottom: 12px;
+        }
+        
+        .footer-col ul li a {
+            color: #ccc;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-col ul li a:hover {
+            color: #d4af37;
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid #333;
+            font-size: 0.9rem;
+            color: #999;
+        }
+        
+        /* Responsiv design */
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+                padding: 15px 0;
+            }
+            
+            nav ul {
+                margin-top: 15px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            nav ul li {
+                margin: 5px 15px;
+            }
+            
+            .hero-content h1 {
+                font-size: 2.5rem;
+            }
+            
+            .about-content, .environment-content, .contact-content, .footer-content {
+                flex-direction: column;
+            }
+            
+            .about-text {
+                padding-right: 0;
+                margin-bottom: 30px;
+            }
+            
+            .stats {
+                flex-direction: column;
+                gap: 30px;
+            }
+            
+            .menu-tabs {
+                flex-wrap: wrap;
+            }
+            
+            .tab-btn {
+                margin-bottom: 10px;
+            }
+            
+            .booking-buttons {
+                flex-direction: column;
+            }
+            
+            .contact-info {
+                gap: 30px;
+            }
+            
+            .contact-header h1,
+            .contact-header h2 {
+                font-size: 2.5rem;
+            }
+            
+            .contact-icons {
+                gap: 40px;
+            }
+            
+            .icon-circle {
+                width: 70px;
+                height: 70px;
+            }
+            
+            .icon-circle i {
+                font-size: 25px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .contact-icons {
+                gap: 30px;
+                flex-direction: column;
+            }
+            
+            .contact-header h1,
+            .contact-header h2 {
+                font-size: 2rem;
+            }
+        }
+        /* Hamburgarikonen */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    width: 25px;
+    height: 20px;
+    justify-content: space-between;
+    z-index: 1100;
+}
+
+.hamburger span {
+    display: block;
+    height: 3px;
+    background: #fff;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+}
+
+/* ===== MOBILMENY ===== */
+@media (max-width: 768px) {
+    .header-container {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    /* Dölj vanliga menyn */
+    nav {
+        position: absolute;
+        top: 60px; /* precis under headern */
+        right: 20px;
+        background: #1a1a1a;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        display: none;
+        flex-direction: column;
+        z-index: 1100;
+        width: auto;   /* liten box istället för hela bredden */
+    }
+
+    nav.active {
+        display: flex;
+        animation: dropdown 0.3s ease forwards;
+    }
+
+    @keyframes dropdown {
+        from {
+            opacity: 0;
+            transform: translateY(-20px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    nav ul {
+        flex-direction: column;
+        text-align: right;
+    }
+
+    nav ul li {
+        opacity: 0;
+        transform: translateX(30px);
+        margin: 12px 0;
+    }
+
+    nav ul li.show {
+        opacity: 1;
+        transform: translateX(0);
+        transition: all 0.4s ease;
+    }
+
+    /* Hamburger ikon */
+    .hamburger {
+        display: flex;
+        position: relative;
+        z-index: 1101;
+    }
+
+    /* Animation för X */
+    .hamburger.active span:nth-child(1) {
+        transform: rotate(45deg) translateY(8px);
+    }
+    .hamburger.active span:nth-child(2) {
+        opacity: 0;
+    }
+    .hamburger.active span:nth-child(3) {
+        transform: rotate(-45deg) translateY(-8px);
+    }
+}
+
+/* Scroll-to-top knapp */
+.scroll-to-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 50px;
+  height: 50px;
+  background: linear-gradient(to bottom, #ffd700, #ff8c00); /* gul → orange */
+  ;
+  color: white;
+  font-size: 43px;
+  margin-bottom: 20px;
+  font-weight: bold;
+  text-align: center;
+  line-height: 50px;
+  border-radius: 50%;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  cursor: pointer;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+  z-index: 1000;
+  opacity: 0.8;
+  text-decoration: none;
+ display: none;
+}
+
+.scroll-to-top:hover {
+  transform: scale(1.1);
+  opacity: 1;
+}
+
+
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <!-- Scroll to top knapp -->
+<a href="#hem" class="scroll-to-top" aria-label="Till toppen">
+  ↑
+</a>
+
+        
+        <div class="container header-container">
+            <div class="logo">JÄRNA KÖK & BAR</div>
+            <nav>
+                <ul>
+                    <li><a href="#hem">HEM</a></li>
+                    <li><a href="#om-oss">OM OSS</a></li>
+                    <li><a href="#meny">MENY</a></li>
+                    <li><a href="#miljo">MILJÖ</a></li>
+                    <li><a href="#kontakt">KONTAKT</a></li>
+                </ul>
+            </nav>
+            <!-- Hamburger ikon -->
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hem">
+        <div class="container hero-content">
+            <div>
+                <h1>JÄRNA KÖK & BAR</h1>
+                <p>Välkommen till Järna Kök & Bar. Här hittar du en unik matupplevelse som kombinerar traditionella och moderna smaker.</p>
+                <div>
+                    <a href="#meny" class="btn">UPPTÄCK MENYN →</a>
+                    <a href="#miljo" class="btn btn-outline">SE MILJÖN</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="om-oss">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Passion för</h2>
+                    <h2 class="highlight">Perfektion</h2>
+                    <p>Redan på 80-talet har vi stävat efter att skapa en unik matupplevelse. Varje rätt berättar en historia, varje smak är noggrant utvald. Alla våra rätter är tillagade med omsorg och kärlek.</p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <span class="stat-number">40+</span>
+                            <span class="stat-label">ÅR AV EXCELLENS</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">4★</span>
+                            <span class="stat-label">STJÄRNIGT</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">140</span>
+                            <span class="stat-label">SITTPLATSER</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="bilder/BordPlats2.jpeg" alt="Bild på bord innomhus">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Menu Section -->
+    <section class="menu" id="meny">
+        <div class="container">
+            <h2 class="section-title">Vår Meny</h2>
+            <p class="section-subtitle">Njut av våra utsökta rätter tillagade med de bästa råvarorna</p>
+            
+            <!-- Förrätter -->
+            <div id="forratter-content" class="tab-content active">
+                <div class="menu-category">
+                    <h3>FÖRRÄTTER</h3>
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">VITLÖKSBRÖD</div>
+                                <div class="item-price">55:-</div>
+                            </div>
+                            <div class="item-desc">Med vitlökssås</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">TOAST SKAGEN</div>
+                                <div class="item-price">95:-</div>
+                            </div>
+                            <div class="item-desc">Med citron & dill</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">CHILLI OCH VITLÖKSFRÄSTA SCAMPI</div>
+                                <div class="item-price">125:-</div>
+                            </div>
+                            <div class="item-desc">Serveras med romansallad, citron, rödlöksbäd & vitlöksbröd</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Huvudrätter -->
+            <div id="huvudratter-content" class="tab-content">
+                <!-- Pizzor Klass 1 -->
+                <div class="menu-category">
+                    <h3>PIZZOR KLASS 1</h3>
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">MARGHERITA</div>
+                                <div class="item-price">109:-</div>
+                            </div>
+                            <div class="item-desc">Tomatsås, ost</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">VESUVIO</div>
+                                <div class="item-price">109:-</div>
+                            </div>
+                            <div class="item-desc">Skinka</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">CAPRICCIOSA</div>
+                                <div class="item-price">109:-</div>
+                            </div>
+                            <div class="item-desc">Skinka, champinjoner</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">FUNGHI</div>
+                                <div class="item-price">109:-</div>
+                            </div>
+                            <div class="item-desc">Champinjoner</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">HAWAII</div>
+                                <div class="item-price">109:-</div>
+                            </div>
+                            <div class="item-desc">Skinka, ananas</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">CALZONE</div>
+                                <div class="item-price">109:-</div>
+                            </div>
+                            <div class="item-desc">(Inbakad), skinka</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">OPERA</div>
+                                <div class="item-price">109:-</div>
+                            </div>
+                            <div class="item-desc">Skinka, tonfisk</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">ALTONNO</div>
+                                <div class="item-price">109:-</div>
+                            </div>
+                            <div class="item-desc">Tonfisk</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">ORIENTALE</div>
+                                <div class="item-price">109:-</div>
+                            </div>
+                            <div class="item-desc">Paprika, lök, ananas</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">BOLOGNESE</div>
+                                <div class="item-price">109:-</div>
+                            </div>
+                            <div class="item-desc">Köttfärs, lök</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Pizzor Klass 2 -->
+                <div class="menu-category">
+                    <h3>PIZZOR KLASS 2</h3>
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">BIG BEN</div>
+                                <div class="item-price">119:-</div>
+                            </div>
+                            <div class="item-desc">Bacon, lök, ägg</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">RIWIERA</div>
+                                <div class="item-price">119:-</div>
+                            </div>
+                            <div class="item-desc">Champinjoner, räckor</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">AMORE</div>
+                                <div class="item-price">119:-</div>
+                            </div>
+                            <div class="item-desc">Tonfisk, räkor</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">BUSSOLA</div>
+                                <div class="item-price">119:-</div>
+                            </div>
+                            <div class="item-desc">Skinka, räkor</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">MARINARA</div>
+                                <div class="item-price">119:-</div>
+                            </div>
+                            <div class="item-desc">Räkor, musslor</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">AZTEKA</div>
+                                <div class="item-price">119:-</div>
+                            </div>
+                            <div class="item-desc">Skinka, jalapeños, tacokrydda, tacosås, vitlökssås</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">PESANA</div>
+                                <div class="item-price">119:-</div>
+                            </div>
+                            <div class="item-desc">Salami, paprika, lök</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">PRINCESS</div>
+                                <div class="item-price">119:-</div>
+                            </div>
+                            <div class="item-desc">Skinka, räkor, ananas</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">Vegetarisk</div>
+                                <div class="item-price">119:-</div>
+                            </div>
+                            <div class="item-desc">Champinjoner, lök, oliver, paprika, kronärtskocka</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">DEL MONTE</div>
+                                <div class="item-price">119:-</div>
+                            </div>
+                            <div class="item-desc">Skinka, banan, curry</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">CALZONE SPECIAL</div>
+                                <div class="item-price">119:-</div>
+                            </div>
+                            <div class="item-desc">Skinka, räkor, champinjoner</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">ITALIA</div>
+                                <div class="item-price">119:-</div>
+                            </div>
+                            <div class="item-desc">Skinka, champinjoner, räkor</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">PRIMA VERA</div>
+                                <div class="item-price">119:-</div>
+                            </div>
+                            <div class="item-desc">Banan, ananas, curry</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">CASABLANCA</div>
+                                <div class="item-price">119:-</div>
+                            </div>
+                            <div class="item-desc">Champinjoner, salami, lök, pepperoni</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">JÄRNA SPECIAL</div>
+                                <div class="item-price">119:-</div>
+                            </div>
+                            <div class="item-desc">Köttfärs, tomater, vitlökssås, cayennekrydda</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">VENEZIA</div>
+                                <div class="item-price">119:-</div>
+                            </div>
+                            <div class="item-desc">Bacon, salami, lök</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">FONTANA</div>
+                                <div class="item-price">119:-</div>
+                            </div>
+                            <div class="item-desc">Fårost, tomater, lök, pepperoni</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">HAVANNA</div>
+                                <div class="item-price">119:-</div>
+                            </div>
+                            <div class="item-desc">Kyckling, ananas, lök, curry</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">TROPICANA</div>
+                                <div class="item-price">119:-</div>
+                            </div>
+                            <div class="item-desc">Skinka, banan, ananas, curry</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Pizzor Klass 3 -->
+                <div class="menu-category">
+                    <h3>PIZZOR KLASS 3</h3>
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">HUSETS SPECIAL</div>
+                                <div class="item-price">139:-</div>
+                            </div>
+                            <div class="item-desc">Oxfilé, champinjoner, bearnaisesås</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">KEBABPIZZA</div>
+                                <div class="item-price">139:-</div>
+                            </div>
+                            <div class="item-desc">Kebabkött, tomater, lök, feferoni, vitlökssås</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">GYROSPIZZA</div>
+                                <div class="item-price">139:-</div>
+                            </div>
+                            <div class="item-desc">Gyroskött, tomater, lök, feferoni, gyrossås</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">CIAO CIAO</div>
+                                <div class="item-price">139:-</div>
+                            </div>
+                            <div class="item-desc">Oxfilé, tomater, vitlök</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">BELLA PI</div>
+                                <div class="item-price">139:-</div>
+                            </div>
+                            <div class="item-desc">Fläskfilé, champinjoner, lök, bearnaisesås</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">MEXICANA</div>
+                                <div class="item-price">139:-</div>
+                            </div>
+                            <div class="item-desc">Köttfärs, lök, vitlökssås, jalapeños, tacosås</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">ACAPULCO</div>
+                                <div class="item-price">139:-</div>
+                            </div>
+                            <div class="item-desc">Oxfilé, lök, tacokrydda, vitlökssås, jalapeños, tacosås</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">TEFAT</div>
+                                <div class="item-price">139:-</div>
+
+                            </div>
+                            <div class="item-desc">Skinka, champinjoner, räkor</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">SUBMARINE SPECIAL</div>
+                                <div class="item-price">139:-</div>
+                            </div>
+                            <div class="item-desc">Oxfilé, lök, champinjoner, paprika, bearnaisesås</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">ROFFES SPECIAL</div>
+                                <div class="item-price">139:-</div>
+                            </div>
+                            <div class="item-desc">Skinka, bacon, köttfärs, champinjoner, ananas, räkor, bearnaisesås</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">BRENDAS SPECIAL</div>
+                                <div class="item-price">139:-</div>
+                            </div>
+                            <div class="item-desc">Oxfilé, sparris, lök, bearnaisesås</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">PIEDRO SPECIAL</div>
+                                <div class="item-price">139:-</div>
+                            </div>
+                            <div class="item-desc">Oxfilé, banan, räkor, champinjoner, bearnaisesås</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">EDDIES SPECIAL</div>
+                                <div class="item-price">139:-</div>
+                            </div>
+                            <div class="item-desc">Oxfilé, räkor, paprika, champinjoner, lök, bearnaisesås</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">SICILIEN SPECIAL</div>
+                                <div class="item-price">139:-</div>
+                            </div>
+                            <div class="item-desc">Köttfärs, salami, tomater, paprika, kebabkrydda</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">QUATTRO</div>
+                                <div class="item-price">139:-</div>
+                            </div>
+                            <div class="item-desc">Skinka, champinjoner, räkor, musslor, kronärtskocka</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">LAGUNA</div>
+                                <div class="item-price">139:-</div>
+                            </div>
+                            <div class="item-desc">Skinka, tonfisk, musslor, räkor</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">GORGONZOLA SPECIAL</div>
+                                <div class="item-price">139:-</div>
+                            </div>
+                            <div class="item-desc">Oxfilé, gorgonzola ost, lök, champinjoner, oliver</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">INDIANA SPECIAL</div>
+                                <div class="item-price">139:-</div>
+                            </div>
+                            <div class="item-desc">Skinka, räkor, banan, ananas, parprika, lök, curry</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">UBÅT</div>
+                                <div class="item-price">139:-</div>
+                            </div>
+                            <div class="item-desc">Fläskfilé, tomater, lök, bearnaisesås</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">VIKING KEBAB/GYROS</div>
+                                <div class="item-price">139:-</div>
+                            </div>
+                            <div class="item-desc">Isbergssallad, lök, tomater, feferoni</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Gourmetpizzor -->
+                <div class="menu-category">
+                    <h3>GOURMETPIZZOR</h3>
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">TYSON SPECIAL</div>
+                                <div class="item-price">149:-</div>
+                            </div>
+                            <div class="item-desc">Mozzarella, fetaost, gorgonzola ost, pizzaost, ruccola</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">ANTROP SPECIAL</div>
+                                <div class="item-price">149:-</div>
+                            </div>
+                            <div class="item-desc">Mozzarella, rödlök, champinjoner, paprika, aubergine, zucchini, oliver, ruccola</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">RAMBO</div>
+                                <div class="item-price">149:-</div>
+                            </div>
+                            <div class="item-desc">Fläskfilé, oxfilé, salami, bacon, lök, bearnaisesås</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Pasta -->
+                <div class="menu-category">
+                    <h3>PASTA</h3>
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">HUSETS PASTA PROVENCALE</div>
+                                <div class="item-price">189:-</div>
+                            </div>
+                            <div class="item-desc">Oxfilé, paprika, champinjoner, grädde, vitlök & sambal</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">SCAMPI PASTA</div>
+                                <div class="item-price">199:-</div>
+                            </div>
+                            <div class="item-desc">Vitlöksfrästa scampi, parmesan ost & tomatsås</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">KYCKLING PASTA</div>
+                                <div class="item-price">139:-</div>
+                            </div>
+                            <div class="item-desc">Curry, primörer, parmesan ost & grädde</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">PASTA CARBONARA</div>
+                                <div class="item-price">139:-</div>
+                            </div>
+                            <div class="item-desc">Bacon, äggula</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">VEGO PASTA</div>
+                                <div class="item-price">139:-</div>
+                            </div>
+                            <div class="item-desc">Primörer, grädde</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- À la carte -->
+                <div class="menu-category">
+                    <h3>À LA CARTE</h3>
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">HUSETS PEPPARSTEK</div>
+                                <div class="item-price">289:-</div>
+                            </div>
+                            <div class="item-desc">Oxfilé serveras med klyft/pommes & grönpepparsås</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">OXFILÉ PÅ PLANKA</div>
+                                <div class="item-price">269:-</div>
+                            </div>
+                            <div class="item-desc">Serveras med baconlindad sparris, potatis duchesse, grillad tomat & bearnaisesås</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">FLÄSKFILÉ PÅ PLANKA</div>
+                                <div class="item-price">189:-</div>
+                            </div>
+                            <div class="item-desc">Serveras med baconlindad sparris, potatis duchesse, grillad tomat & bearnaisesås</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">FLÄSKFILÉ OSCAR</div>
+                                <div class="item-price">189:-</div>
+                            </div>
+                            <div class="item-desc">Serveras med pommes, grillad tomat, räkor & bearnaisesås</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">FLÄSKSCHNITZEL</div>
+                                <div class="item-price">179:-</div>
+                            </div>
+                            <div class="item-desc">Serveras med klyftpotatis, grillad tomat & rödvinssky</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">HELSTEKT KYCKLINGFILÉ</div>
+                                <div class="item-price">169:-</div>
+                            </div>
+                            <div class="item-desc">Serveras med klyftpotatis, rödvinssås & bearnaisesås</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">KÖTTBULLAR (HEMLAGADE)</div>
+                                <div class="item-price">149:-</div>
+                            </div>
+                            <div class="item-desc">Med potatismos & lingon</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Hamburgare -->
+                <div class="menu-category">
+                    <h3>HAMBURGARE</h3>
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">MEXICANSK HAMBURGARE</div>
+                                <div class="item-price">149:-</div>
+                            </div>
+                            <div class="item-desc">cheddarost, jalapeños, sallad, lök, tomat, ketchup och texdressing</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">TEX MEX BURGARE</div>
+                                <div class="item-price">149:-</div>
+                            </div>
+                            <div class="item-desc">cheddarost, bacon, sallad, lök, tomat, ketchup och texdressing</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Fisk -->
+                <div class="menu-category">
+                    <h3>FISK</h3>
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">GÖSFILÉ</div>
+                                <div class="item-price">219:-</div>
+                            </div>
+                            <div class="item-desc">Citrus och vitlöksmarinerad gösfilé med klassisk skagenröra, räkor & kokt potatis</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">LAX PÅ PLANKA</div>
+                                <div class="item-price">189:-</div>
+                            </div>
+                            <div class="item-desc">Serveras med potatis duchesse, grillad tomat & bearnaisesås</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">RÖDSPETTA</div>
+                                <div class="item-price">159:-</div>
+                            </div>
+                            <div class="item-desc">Serveras med kokt potatis och remouladsås</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Sallader -->
+                <div class="menu-category">
+                    <h3>SALLADER</h3>
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">RÄKSALLAD</div>
+                                <div class="item-price">179:-</div>
+                            </div>
+                            <div class="item-desc">Med handskalade räkor</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">CEASARSALLAD</div>
+                                <div class="item-price">149:-</div>
+                            </div>
+                            <div class="item-desc">Med grillad kyckling</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">GREKISKSALLAD</div>
+                                <div class="item-price">149:-</div>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">TONFISKSALLAD</div>
+                                <div class="item-price">139:-</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Övriga rätter -->
+                <div class="menu-category">
+                    <h3>ÖVRIGA RÄTTER</h3>
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">TALLRIK</div>
+                                <div class="item-price">129:-</div>
+                            </div>
+                            <div class="välj">Välj mellan</div>
+                            <div class="item-desc">Kebab/Gyros/Kyckling/falafel</div>
+                            <div class="item-desc">Serveras med ris/pommes</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">RULLE</div>
+                                <div class="item-price">119:-</div>
+                            </div>
+                            <div class="välj">Välj mellan</div>
+                            <div class="item-desc">Kebab/Gyros/Kyckling/falafel</div>
+                            <div class="item-desc"></div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">MED BRÖD</div>
+                                <div class="item-price">99:-</div>
+                            </div>
+                            <div class="välj">Välj mellan</div>
+                            <div class="item-desc">Kebab/Gyros/Kyckling/falafel</div>
+                            <div class="item-desc"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Barnmeny -->
+                <div class="menu-category">
+                    <h3>BARNMENY</h3>
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">HAMBURGARE 90g</div>
+                                <div class="item-price">99:-</div>
+                            </div>
+                            <div class="item-desc"></div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">CHICKEN NUGGETS</div>
+                                <div class="item-price">99:-</div>
+                            </div>
+                            <div class="item-desc"></div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">KÖTTBULLAR</div>
+                                <div class="item-price">99:-</div>
+                            </div>
+                            <div class="item-desc"></div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">PANNKAKOR</div>
+                                <div class="item-price">99:-</div>
+                            </div>
+                            <div class="item-desc"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Dessert -->
+            <div id="dessert-content" class="tab-content">
+                <div class="menu-category">
+                    <h3>DESSERT</h3>
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <div class="item-name">BARNENS FAVORIT GLASS</div>
+                                <div class="item-price">49:-</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Environment Section -->
+    <section class="environment" id="miljo">
+        <div class="container">
+            <h2 class="section-title">Två Världar - En Upplevelse</h2>
+            
+            <div class="environment-content">
+                <div class="env-image indoor"></div>
+                <div class="env-card">
+                    <h3>INOMHUS ELEGANS</h3>
+                    <p>Alla sinnen väcks till liv i vår eleganta inomhusmiljö, där varje detalj är noggrant utvald för att skapa en oförglömlig upplevelse. Men det är inte bara maten som imponerar – vår service är lika exceptionell.</p>
+                    <ul class="env-features">
+                        <li>noggrant utvalda</li>
+                        <li>Utmärkt service</li>
+                        <li>Enastående atmosfär</li>
+                        <li>100 sittplatser</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="environment-content" style="margin-top: 80px; flex-direction: row-reverse;">
+                <div class="env-image outdoor"></div>
+                <div class="env-card">
+                    <h3>UTOMHUS CHARM</h3>
+                    <p>Vår terrass är din privata paus i stadens puls. Det idéala stället för en romantisk middag eller ett avslappnat samtal. Kom och njut av den spektakulära atmosfären och låt dig ryckas med av levande musik på helgerna.</p>
+                    <ul class="env-features">
+                        <li>Sociala sammankomster</li>
+                        <li>Under stjärnorna</li>
+                        <li>Levande musik helger</li>
+                        <li>40 sittplatser</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section - HELT OMDESIGNAD -->
+    <section class="contact" id="kontakt">
+        <div class="container">
+            <div class="contact-header">
+                <h1>Besök</h1>
+                <h2>Oss</h2>
+                <p>Vi ser fram emot att välkomna dig! Här hittar du oss, och du kan enkelt nå oss via telefon eller e-post. Våra öppettider gör det enkelt att planera ditt besök.</p>
+            </div>
+            
+            <div class="contact-icons">
+                <div class="contact-item">
+                    <div class="icon-circle">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="contact-label">Adress</div>
+                    <div class="contact-value">Storgatan 5 A</div>
+                    <div class="contact-value">153 30 Järna</div>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="icon-circle">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div class="contact-label">Kontakt</div>
+                    <div class="contact-value">08-551 703 40</div>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="icon-circle">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="contact-label">Öppetider</div>
+                    <div class="contact-value">Mån-Tor: 11:00-21:00</div>
+                    <div class="contact-value">Fre: 11:00-23:00</div>
+                    <div class="contact-value">Lör: 11:00-00:00</div>
+                    <div class="contact-value">Sön: 11:00-22:00</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer - Uppdaterad enligt bild -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>JÄRNA KÖK & BAR</h3>
+                    <p>En kulinarisk destination som förenar svenska traditioner med modern gastronomi. Välkommen till en värld av smak och elegans.</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>NAVIGATION</h3>
+                    <ul>
+                        <li><a href="#hem">Hem</a></li>
+                        <li><a href="#om-oss">Om oss</a></li>
+                        <li><a href="#meny">Meny</a></li>
+                        <li><a href="#miljo">Miljö</a></li>
+                        <li><a href="#kontakt">Kontakt</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>INFORMATION</h3>
+                    <ul>
+                        <li>Storgatan 5 A</li>
+                        <li>153 30 Järna</li>
+                        <li>08-551 703 40</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>© 2025 Järna Kök & Bar. Alla rättigheter förbehållna.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Tab functionality for menu section
+        document.addEventListener('DOMContentLoaded', function() {
+            const tabBtns = document.querySelectorAll('.tab-btn');
+            const tabContents = document.querySelectorAll('.tab-content');
+            
+            tabBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    // Remove active class from all buttons and contents
+                    tabBtns.forEach(b => b.classList.remove('active'));
+                    tabContents.forEach(c => c.classList.remove('active'));
+                    
+                    // Add active class to clicked button
+                    btn.classList.add('active');
+                    
+                    // Show corresponding content
+                    const tabId = btn.getAttribute('data-tab');
+                    document.getElementById(`${tabId}-content`).classList.add('active');
+                });
+            });
+            
+            // Smooth scrolling for navigation links
+            document.querySelectorAll('nav a, .btn[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    const targetId = this.getAttribute('href');
+                    if(targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if(targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+            
+        // ===== Hamburger Menu =====
+const hamburger = document.querySelector('.hamburger');
+const nav = document.querySelector('nav');
+const navLinks = document.querySelectorAll('nav ul li');
+
+hamburger.addEventListener('click', () => {
+    hamburger.classList.toggle('active');
+    nav.classList.toggle('active');
+
+    if (nav.classList.contains('active')) {
+        navLinks.forEach((link, index) => {
+            setTimeout(() => {
+                link.classList.add('show');
+            }, index * 100); // fördröjning per länk
+        });
+    } else {
+        navLinks.forEach(link => link.classList.remove('show'));
+    }
+});
+
+// Stäng menyn när man klickar på en länk
+document.querySelectorAll('nav a').forEach(link => {
+    link.addEventListener('click', () => {
+        hamburger.classList.remove('active');
+        nav.classList.remove('active');
+        navLinks.forEach(li => li.classList.remove('show'));
+    });
+});
+
+   
+});
+// Scroll-to-top knapp synlighet
+const scrollBtn = document.querySelector(".scroll-to-top");
+
+window.addEventListener("scroll", () => {
+  if (window.scrollY > 300) {
+    scrollBtn.style.display = "block";
+  } else {
+    scrollBtn.style.display = "none";
+  }
+});
+
+
+    </script>
+</body>
+</html>
